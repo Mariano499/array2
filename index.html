@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio Arrays 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-card">
+    <div class="Titulo">
+        <h2 class="exercise-title">
+            <input type="checkbox" checked disabled> Ejercicio Arrays 02: Suma de Valores
+        </h2>
+    </div>
+
+    <div class="instruction-box">
+        <p>Calcula la suma de todos los elementos del array.</p>
+    </div>
+
+    <div class="array-display-box">
+        <p>Array: <span id="array-ejemplo">[15, 8, 23, 42, 7, 99, 14, 33, 50, 61]</span></p>
+    </div>
+
+    <div id="output-container" class="output-container">
+        <p class="click-instruction" id="click-instruction-text">Haz clic para calcular la suma.</p>
+    </div>
+
+    <button class="action-button" onclick="calcularSumaArray()">
+        ¡Calcular Suma!
+    </button>
+    </div>
+    
+    <script>
+
+        function calcularSumaArray() {
+    const miArray = [15, 8, 23, 42, 7, 99, 14, 33, 50, 61];
+    
+    let sumaTotal = 0;
+    
+    const outputContainer = document.getElementById('output-container');
+    const instructionText = document.getElementById('click-instruction-text');
+
+    
+
+    for (let i = 0; i < miArray.length; i++) {
+        sumaTotal = sumaTotal + miArray[i];
+    }
+    
+    outputContainer.innerHTML = `<p>La suma de todos los valores es: ${sumaTotal}</p>`;
+}
+
+    </script>
+
+</body>
+</html>
